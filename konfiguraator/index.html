@@ -20,6 +20,9 @@
 <meta property="og:image" content="https://norvo.ee/img/og.jpg">
 <meta property="og:locale" content="et_EE">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "NORVO pergola konfiguraator", "url": "https://norvo.ee/konfiguraator/", "applicationCategory": "DesignApplication", "operatingSystem": "Web", "browserRequirements": "JavaScript, WebGL", "inLanguage": "et", "description": "Pane 3D-s kokku bioklimaatiline pergola ja saa hinnapakkumine PDF-ina e-postile.", "isAccessibleForFree": true, "provider": {"@type": "Organization", "@id": "https://norvo.ee/#org", "name": "NORVO Outdoor Living", "url": "https://norvo.ee/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "NORVO", "item": "https://norvo.ee/"}, {"@type": "ListItem", "position": 2, "name": "Pergola konfiguraator", "item": "https://norvo.ee/konfiguraator/"}]}]}</script>
+<script src="/js/analuutika.js" defer></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -618,6 +621,7 @@ async function submitOffer(){
       return;
     }
   }
+  if (LIVE && window.norvoTrack) norvoTrack('lead', {form:'konfiguraator', model:st.model, size:`${Math.round(L*100)}x${Math.round(W*100)}`, value:o.net, currency:'EUR'}, {em:meta.client.e, ph:meta.client.p, name:meta.client.n, city:meta.client.c});
   st.sent = {meta, link, mailed:LIVE}; render();   // pakkumist ekraanil ei näidata – see läheb kliendi e-postile
 }
 function specList(){

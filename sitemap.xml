@@ -1,33 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://norvo.ee/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="et" href="https://norvo.ee/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://norvo.ee/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://norvo.ee/"/>
+    <image:image><image:loc>https://norvo.ee/img/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p1.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p2.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p3.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p4.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p5.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p6.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p7.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/zip-screens.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/frameless-glass-doors.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/framed-glass-doors.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/sliding-louvre-doors.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/fixed-louvre-doors.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://norvo.ee/en/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="et" href="https://norvo.ee/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://norvo.ee/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://norvo.ee/"/>
-  </url>
-  <url>
-    <loc>https://norvo.ee/privaatsus/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="et" href="https://norvo.ee/privaatsus/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://norvo.ee/en/privacy/"/>
-  </url>
-  <url>
-    <loc>https://norvo.ee/en/privacy/</loc>
-    <lastmod>2026-11-20</lastmod>
-    <xhtml:link rel="alternate" hreflang="et" href="https://norvo.ee/privaatsus/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://norvo.ee/en/privacy/"/>
+    <image:image><image:loc>https://norvo.ee/img/hero.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p1.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p2.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p3.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p4.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p5.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p6.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/p7.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/zip-screens.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/frameless-glass-doors.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/framed-glass-doors.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/sliding-louvre-doors.webp</image:loc></image:image>
+    <image:image><image:loc>https://norvo.ee/img/fixed-louvre-doors.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://norvo.ee/konfiguraator/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://norvo.ee/privaatsus/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="et" href="https://norvo.ee/privaatsus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://norvo.ee/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norvo.ee/privaatsus/"/>
+  </url>
+  <url>
+    <loc>https://norvo.ee/en/privacy/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="et" href="https://norvo.ee/privaatsus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://norvo.ee/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://norvo.ee/privaatsus/"/>
   </url>
 </urlset>

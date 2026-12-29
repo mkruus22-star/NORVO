@@ -1,4 +1,4 @@
-<!doctype html><html lang="et"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<!doctype html><html lang="et"><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <title>Bioklimaatilised pergolad paigaldusega üle Eesti | NORVO</title>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/img/icons/favicon.svg" type="image/svg+xml">
@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="preload" as="image" href="img/hero.webp">
+<link rel="preload" as="image" href="img/hero.webp" imagesrcset="img/hero-1350.webp 1350w, img/hero.webp 2700w" imagesizes="100vw" fetchpriority="high">
 <link rel="alternate" hreflang="et" href="https://norvo.ee/">
 <link rel="alternate" hreflang="en" href="https://norvo.ee/en/">
 <link rel="alternate" hreflang="x-default" href="https://norvo.ee/">
@@ -48,6 +48,9 @@
       "telephone": "+372 5345 0781",
       "address": {
         "@type": "PostalAddress",
+        "streetAddress": "Viljandi mnt 74",
+        "addressLocality": "Rapla",
+        "postalCode": "79514",
         "addressCountry": "EE"
       },
       "areaServed": {
@@ -76,6 +79,51 @@
         "availableLanguage": [
           "et",
           "en"
+        ]
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Bioklimaatilised pergolad",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "url": "https://norvo.ee/#mudelid",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "NORVO N2 pergola koos paigaldusega",
+              "description": "Käsitsi reguleeritavate lamellidega bioklimaatiline pergola, töötab ilma elektrita, 3 standardsuurust.",
+              "areaServed": "EE",
+              "provider": {
+                "@id": "https://norvo.ee/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://norvo.ee/#mudelid",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "NORVO N4 pergola koos paigaldusega",
+              "description": "Mootoriga lamellide ja LED-valgustusega bioklimaatiline pergola, 5 standardsuurust.",
+              "areaServed": "EE",
+              "provider": {
+                "@id": "https://norvo.ee/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://norvo.ee/#mudelid",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "NORVO N7 pergola koos paigaldusega",
+              "description": "Eritellimusel valmiv bioklimaatiline pergola kuni 400×800 cm, lamellide LED-valgustuse ja vihmaanduriga.",
+              "areaServed": "EE",
+              "provider": {
+                "@id": "https://norvo.ee/#org"
+              }
+            }
+          }
         ]
       }
     },
@@ -106,6 +154,80 @@
         "@id": "https://norvo.ee/#org"
       },
       "primaryImageOfPage": "https://norvo.ee/img/og.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://norvo.ee/#kkk",
+      "inLanguage": "et",
+      "isPartOf": {
+        "@id": "https://norvo.ee/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Mis on bioklimaatiline pergola?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bioklimaatiline pergola on alumiiniumist terrassikatus, mille lamelle saab pöörata 0–100°. Nii reguleerid ise päikest, varju ja õhu liikumist. Suletud lamellidega on katus vihmakindel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kas pergola peab vihma ja lund?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jah. Suletud lamellidelt voolab vihmavesi peidetud rennidesse ja sealt postide kaudu maha. Konstruktsioon on loodud taluma tuult ja lumekoormust."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Millised on NORVO pergolate suurused?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standardsuurused on 300×300, 400×300, 600×300, 400×400 ja 600×400 cm, kõrgus 275 cm. Mudelit N2 saab kolmes ja mudelit N4 viies standardsuuruses. Eritellimusel mudel N7 valmib sinu mõõtudes kuni 400×800 cm."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mis vahe on mudelitel N2, N4 ja N7?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "N2 lamelle liigutad käsitsi ja see töötab ilma elektrita. N4 on mootoriga lamellide ja LED-valgustusega. N7 on eritellimusel valmiv mudel, millel on lamellidesse integreeritud LED-valgustus ja vihmaandur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kas pergola saab kinnitada maja külge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jah. Pergola saab paigaldada maja seina külge või eraldiseisvana aeda või terrassile."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Milliseid külgseinu saab pergolale lisada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Valikus on ZIP-rulookardinad, raamita ja raamiga lükandklaasuksed, liigutatavad lamellseinad ja fikseeritud lamellseinad. Lisada saab ka infrapunasoojendi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kas teete ka terrassi- ja elektritööd?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jah. Kohandame või uuendame terrassi, et pergola sinna sobiks, teeme vajalikud elektritööd ja paigaldame pergola. Tarnime ja paigaldame üle Eesti."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kui palju pergola maksab?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hind sõltub mudelist, suurusest, külgseintest ja paigaldusest. Pane pergola konfiguraatoris kokku ja saadame hinnapakkumise PDF-ina sinu e-postile."
+          }
+        }
+      ]
     }
   ]
 }
@@ -571,6 +693,14 @@ fieldset.field{border:0;margin:0;padding:0}
 .sent p{color:var(--mist)}
 
 /* ---------- CTA + FOOTER ---------- */
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--f-display);font-size:2rem;line-height:1;color:var(--mist)}
+.faq details[open] summary::after{content:"–"}
+.faq h3{font-size:clamp(1.35rem,1.1rem + .8vw,1.75rem)}
+.faq details p{max-width:70ch;padding:0 40px 26px 0;color:var(--mist)}
 footer{background:var(--ink);color:var(--mist-d);font-size:var(--t-sm)}
 .foot{display:grid;grid-template-columns:1fr;gap:40px;padding-block:72px 40px;border-bottom:1px solid var(--line-d)}
 @media (min-width:860px){.foot{grid-template-columns:2fr 1fr 1fr 1fr}}
@@ -648,7 +778,7 @@ footer{background:var(--ink);color:var(--mist-d);font-size:var(--t-sm)}
 <main id="top">
 <!-- HERO -->
 <section class="hero" aria-label="Sissejuhatus">
-  <div class="hero-img"><img src="img/hero.webp" alt="NORVO pergola klaasseintega õhtuses aias" fetchpriority="high"></div>
+  <div class="hero-img"><img src="img/hero.webp" srcset="img/hero-1350.webp 1350w, img/hero.webp 2700w" sizes="100vw" width="2700" height="2160" alt="NORVO pergola klaasseintega õhtuses aias" fetchpriority="high"></div>
   <div class="louvre" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i></div>
   <div class="hero-inner wrap">
     <p class="eyebrow fade-up" style="--d:.6s">NORVO · Outdoor Living</p>
@@ -987,6 +1117,26 @@ footer{background:var(--ink);color:var(--mist-d);font-size:var(--t-sm)}
   </div>
 </section>
 
+<!-- FAQ -->
+<section id="kkk" class="pad" aria-labelledby="kkk-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><p class="eyebrow">KKK</p><h2 id="kkk-h">Korduma kippuvad <em>küsimused.</em></h2></div>
+      <p class="lead rv" style="--rd:.1s">Ei leidnud vastust? Helista <a href="tel:+37253450781">+372 5345 0781</a> või kirjuta <a href="mailto:info@norvo.ee">info@norvo.ee</a>.</p>
+    </div>
+    <div class="faq">
+      <details><summary><h3>Mis on bioklimaatiline pergola?</h3></summary><p>Bioklimaatiline pergola on alumiiniumist terrassikatus, mille lamelle saab pöörata 0–100°. Nii reguleerid ise päikest, varju ja õhu liikumist. Suletud lamellidega on katus vihmakindel.</p></details>
+      <details><summary><h3>Kas pergola peab vihma ja lund?</h3></summary><p>Jah. Suletud lamellidelt voolab vihmavesi peidetud rennidesse ja sealt postide kaudu maha. Konstruktsioon on loodud taluma tuult ja lumekoormust.</p></details>
+      <details><summary><h3>Millised on NORVO pergolate suurused?</h3></summary><p>Standardsuurused on 300×300, 400×300, 600×300, 400×400 ja 600×400 cm, kõrgus 275 cm. Mudelit N2 saab kolmes ja mudelit N4 viies standardsuuruses. Eritellimusel mudel N7 valmib sinu mõõtudes kuni 400×800 cm.</p></details>
+      <details><summary><h3>Mis vahe on mudelitel N2, N4 ja N7?</h3></summary><p>N2 lamelle liigutad käsitsi ja see töötab ilma elektrita. N4 on mootoriga lamellide ja LED-valgustusega. N7 on eritellimusel valmiv mudel, millel on lamellidesse integreeritud LED-valgustus ja vihmaandur.</p></details>
+      <details><summary><h3>Kas pergola saab kinnitada maja külge?</h3></summary><p>Jah. Pergola saab paigaldada maja seina külge või eraldiseisvana aeda või terrassile.</p></details>
+      <details><summary><h3>Milliseid külgseinu saab pergolale lisada?</h3></summary><p>Valikus on ZIP-rulookardinad, raamita ja raamiga lükandklaasuksed, liigutatavad lamellseinad ja fikseeritud lamellseinad. Lisada saab ka infrapunasoojendi.</p></details>
+      <details><summary><h3>Kas teete ka terrassi- ja elektritööd?</h3></summary><p>Jah. Kohandame või uuendame terrassi, et pergola sinna sobiks, teeme vajalikud elektritööd ja paigaldame pergola. Tarnime ja paigaldame üle Eesti.</p></details>
+      <details><summary><h3>Kui palju pergola maksab?</h3></summary><p>Hind sõltub mudelist, suurusest, külgseintest ja paigaldusest. Pane pergola konfiguraatoris kokku ja saadame hinnapakkumise PDF-ina sinu e-postile.</p></details>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section id="kontakt" class="night pad">
   <div class="wrap contact">
@@ -1034,10 +1184,11 @@ footer{background:var(--ink);color:var(--mist-d);font-size:var(--t-sm)}
       <div><p class="k">Pergolad</p><p><a href="#mudelid">Mudelid</a><br><a href="#konfiguraator">Konfiguraator</a><br><a href="#pergolad">Paigaldusviisid</a><br><a href="#tehtud-tood">Projektid</a></p></div>
       <div><p class="k">Jälgi meid</p><p><a href="https://www.facebook.com/profile.php?id=61596428079555" target="_blank" rel="noopener">Facebook</a></p></div>
     </div>
-    <div class="foot-bot"><span>© 2026 NORVO Outdoor Living · Lavrek Solutions OÜ</span><a href="/privaatsus/" style="text-decoration:none">Privaatsuspoliitika</a></div>
+    <div class="foot-bot"><span>© 2026 NORVO Outdoor Living · Lavrek Solutions OÜ</span><a href="/privaatsus/" style="text-decoration:none">Privaatsuspoliitika</a><a href="#" data-kypsised hidden>Küpsiste seaded</a></div>
   </div>
 </footer>
 
+<script src="/js/analuutika.js" defer></script>
 <div class="mcta" id="mcta"><a class="btn glow" href="#kontakt">Küsi pakkumist <svg viewBox="0 0 18 10" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M0 5h17M13 1l4 4-4 4"/></svg></a></div>
 
 <script>
@@ -1242,10 +1393,12 @@ footer{background:var(--ink);color:var(--mist-d);font-size:var(--t-sm)}
       'Mudel': $('#f-model').value || 'Pole veel kindel', 'Suurus': $('#f-size').value,
       'Paigalduskoht': mount ? mount.value : '', 'Kommentaar': $('#f-msg').value.trim()
     };
+    var lead = {model:$('#f-model').value, size:$('#f-size').value, user:{em:em, ph:$('#f-phone').value, name:name, city:$('#f-city').value}};
     var btn = $('button[type=submit]', form); btn.disabled = true; btn.firstChild.textContent = 'Saadan… ';
     fetch('https://formsubmit.co/ajax/info@norvo.ee', {method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json'}, body: JSON.stringify(data)})
       .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function(){
+        if (window.norvoTrack) norvoTrack('lead', {form:'kontaktivorm', model:lead.model, size:lead.size}, lead.user);
         form.innerHTML = '<div class="sent"><p class="eyebrow">Päring saadetud</p><h3>Aitäh' + (name ? ', ' + esc(name) : '') + '!</h3><p>Saadame hinnapakkumise aadressile <b>' + esc(em) + '</b> ühe tööpäeva jooksul.</p></div>';
       })
       .catch(function(){

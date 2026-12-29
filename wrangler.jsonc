@@ -4,6 +4,8 @@
   "main": "worker/index.js",
   "compatibility_date": "2026-10-01",
   "keep_vars": true,
+  // avalikud ID-d; salajased võtmed (GA4_API_SECRET, META_CAPI_TOKEN) lisa Cloudflare'i Secretina. META_PIXEL_ID lisandub, kui Pixel on loodud
+  "vars": {"GA4_ID": "G-GNY9X0P7W4"},
   "assets": {
     "directory": "./",
     "binding": "ASSETS",

@@ -17,10 +17,12 @@
 
   var T = en ? {
     title:'Cookies', text:'With your consent we use analytics cookies to improve the website and marketing cookies to measure our ads. Nothing is loaded before you choose.',
+    textA:'With your consent we use analytics cookies to improve the website. Nothing is loaded before you choose.', textM:'With your consent we use marketing cookies to measure our ads. Nothing is loaded before you choose.',
     more:'Privacy policy', href:'/en/privacy/', all:'Accept all', none:'Only necessary', set:'Settings', save:'Save choice',
     a:'Analytics', ad:'Google Analytics: how visitors use the site', m:'Marketing', md:'Meta (Facebook, Instagram): ad measurement and audiences', n:'Necessary', nd:'Always on: remembers your cookie choice', link:'Cookie settings'
   } : {
     title:'Küpsised', text:'Sinu nõusolekul kasutame analüütikaküpsiseid, et veebilehte paremaks teha, ja turundusküpsiseid, et mõõta oma reklaame. Enne sinu valikut ei laadita midagi.',
+    textA:'Sinu nõusolekul kasutame analüütikaküpsiseid, et veebilehte paremaks teha. Enne sinu valikut ei laadita midagi.', textM:'Sinu nõusolekul kasutame turundusküpsiseid, et mõõta oma reklaame. Enne sinu valikut ei laadita midagi.',
     more:'Privaatsuspoliitika', href:'/privaatsus/', all:'Luban kõik', none:'Ainult vajalikud', set:'Seaded', save:'Salvesta valik',
     a:'Analüütika', ad:'Google Analytics: kuidas külastajad lehte kasutavad', m:'Turundus', md:'Meta (Facebook, Instagram): reklaamide mõõtmine ja sihtrühmad', n:'Vajalikud', nd:'Alati sees: jätab meelde sinu küpsisevaliku', link:'Küpsiste seaded'
   };
@@ -105,8 +107,9 @@
     document.cookie.split('; ').forEach(function(c){ var n = c.split('=')[0]; if (/^(_ga|_gid|_fbp|_fbc)/.test(n)) ['', '; domain=.' + host, '; domain=' + host].forEach(function(d){ document.cookie = n + '=; Max-Age=0; path=/' + d; }); });
   }
   function choose(a, m){
+    a = !!(a && cfg.ga); m = !!(m && cfg.px);                       // luba kehtib ainult teenustele, mille kohta küsiti
     var before = consent, had = before && ((before.a && !a) || (before.m && !m));
-    consent = {v:VER, t:Date.now(), a:!!a, m:!!m};
+    consent = {v:VER, t:Date.now(), a:a, m:m, qa:!!cfg.ga, qm:!!cfg.px};
     try { localStorage.setItem(KEY, JSON.stringify(consent)); } catch(e){}
     if (box){ box.remove(); box = null; }
     if (had){ wipe(); location.reload(); return; }                 // tagasivõtmine peatab juba laetud teenused
@@ -127,15 +130,15 @@
     css(); if (box) box.remove();
     box = document.createElement('div'); box.className = 'nk'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', T.title); box.tabIndex = -1;
     var row = function(k, t, d, on, dis){ return '<label><input type="checkbox" data-k="' + k + '"' + (on ? ' checked' : '') + (dis ? ' disabled' : '') + '><span><b>' + t + '</b><small>' + d + '</small></span></label>'; };
-    box.innerHTML = '<h2>' + T.title + '</h2><p>' + T.text + ' <a href="' + T.href + '">' + T.more + '</a></p>'
-      + '<div class="nk-o"' + (open ? '' : ' hidden') + '>' + row('n', T.n, T.nd, true, true) + row('a', T.a, T.ad, consent && consent.a) + row('m', T.m, T.md, consent && consent.m) + '</div>'
+    box.innerHTML = '<h2>' + T.title + '</h2><p>' + (cfg.ga && cfg.px ? T.text : cfg.ga ? T.textA : T.textM) + ' <a href="' + T.href + '">' + T.more + '</a></p>'
+      + '<div class="nk-o"' + (open ? '' : ' hidden') + '>' + row('n', T.n, T.nd, true, true) + (cfg.ga ? row('a', T.a, T.ad, consent && consent.a) : '') + (cfg.px ? row('m', T.m, T.md, consent && consent.m) : '') + '</div>'
       + '<div class="nk-b"><button type="button" data-c="none">' + T.none + '</button><button type="button" data-c="all">' + T.all + '</button><button type="button" class="t" data-c="' + (open ? 'save' : 'set') + '">' + (open ? T.save : T.set) + '</button></div>';
     box.addEventListener('click', function(e){
       var c = e.target.getAttribute && e.target.getAttribute('data-c'); if (!c) return;
       if (c === 'all') choose(true, true);
       else if (c === 'none') choose(false, false);
       else if (c === 'set'){ box.querySelector('.nk-o').hidden = false; e.target.setAttribute('data-c', 'save'); e.target.textContent = T.save; }
-      else choose(box.querySelector('[data-k=a]').checked, box.querySelector('[data-k=m]').checked);
+      else { var on = function(k){ var i = box.querySelector('[data-k=' + k + ']'); return !!i && i.checked; }; choose(on('a'), on('m')); }
     });
     document.body.appendChild(box); if (open) box.focus();
   }
@@ -145,6 +148,8 @@
     if (!c || (!c.ga && !c.px)) return;
     cfg = c;
     document.querySelectorAll('[data-kypsised]').forEach(function(l){ l.hidden = false; l.addEventListener('click', function(e){ e.preventDefault(); banner(true); }); });
-    if (consent) start(); else if (!isPrivate()) banner(false);
+    var asked = consent && (!cfg.ga || consent.qa) && (!cfg.px || consent.qm);   // uue teenuse lisandumisel küsime uuesti
+    if (consent) start();
+    if (!asked && !isPrivate()) banner(false);
   }).catch(function(){});
 })();
